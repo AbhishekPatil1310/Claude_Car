@@ -1,0 +1,98 @@
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+/coverage/
+**/doc/api/
+.widget_preview/
+migrate_working_dir/
+app.*.symbols
+app.*.map.json
+# pubspec.lock is committed on purpose: it pins the versions the game builds with.
+
+# Native engine (C++ / CMake)
+/native/build*/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+CMakeUserPresets.json
+compile_commands.json
+.cache/
+.ccache/
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.pdb
+
+# Output of the headless and sound_render tools
+/*.png
+/*.wav
+
+# Blender and Python (tools/models)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.blend
+*.blend[0-9]*
+
+# Platform folders
+**/flutter/ephemeral/
+/android/.gradle/
+/android/local.properties
+/android/app/debug/
+/android/app/profile/
+/android/app/release/
+**/ios/Flutter/.last_build_id
+**/Pods/
+**/xcuserdata/
+.build/
+.buildlog/
+.swiftpm/
+
+# Secrets and signing keys
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.pem
+key.properties
+
+# Packaged builds
+/dist/
+*.zip
+*.tar.gz
+*.AppImage
+*.deb
+
+# Editors
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/*
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/extensions.json
+*.swp
+*~
+
+# Operating systems and logs
+.DS_Store
+Thumbs.db
+desktop.ini
+.Trash-*/
+*.log
+*.class
+.atom/
+.history
+.svn/
+core.[0-9]*
